@@ -2,8 +2,6 @@
 
 # APP desarrollado por: Univ. Ronald Vargas Quispe, Carrera de INFORMÁTICA - UMSA
 
-## Contacto: Telegram: (@yooy_21)
-
 Guia para instalar y ejecutar Dental Gest en Windows. El proyecto Android se comunica por HTTP con las API PHP en XAMPP, y las API guardan los datos en MySQL/MariaDB.
 
 ## 1. Requisitos y archivos
