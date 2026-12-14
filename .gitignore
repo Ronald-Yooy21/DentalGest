@@ -1,0 +1,21 @@
+# Archivos generados por Eclipse y Android
+**/bin/
+**/gen/
+**/build/
+**/.metadata/
+**/local.properties
+
+# Archivos compilados
+*.class
+*.apk
+
+# Credenciales y claves privadas
+.env
+*.keystore
+*.jks
+
+# Archivos temporales
+*.log
+*.tmp
+Thumbs.db
+.DS_Store

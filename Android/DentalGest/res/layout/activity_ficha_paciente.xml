@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:background="#F4F9F6" android:fillViewport="true">
+    <LinearLayout android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:focusableInTouchMode="true">
+    <TextView android:text="Ficha del paciente" style="@style/DGTitulo" />
+    <TextView android:id="@+id/estadoFicha" style="@style/DGEtiqueta" />
+    <LinearLayout android:id="@+id/resumenFicha" android:visibility="gone"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:layout_marginTop="10dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp" android:background="#094436">
+            <TextView android:id="@+id/nombreFicha" style="@style/DGTitulo" android:textColor="#FFFFFF" />
+            <TextView android:id="@+id/ciFicha" style="@style/DGEtiqueta" android:textColor="#C3F1D9" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:orientation="vertical"
+            android:padding="14dp" android:background="@drawable/dg_ficha_panel">
+            <TextView android:id="@+id/saldoFicha" style="@style/DGTitulo" />
+            <TextView android:id="@+id/citaFicha" style="@style/DGEtiqueta" />
+        </LinearLayout>
+        <TextView android:id="@+id/detallePaciente" style="@style/DGEtiqueta"
+            android:background="@drawable/dg_ficha_panel" android:padding="14dp"
+            android:lineSpacingExtra="5dp" android:layout_marginTop="10dp" android:layout_marginBottom="12dp" />
+        <Button style="@style/DGAccion" android:text="Tratamientos y Pagos" android:onClick="abrirTratamientos" />
+        <Button style="@style/DGAccion" android:text="Citas" android:onClick="abrirCitas" />
+    </LinearLayout>
+    <Button android:id="@+id/reintentarFicha" android:visibility="gone" style="@style/DGAccion" android:text="Reintentar" android:onClick="reintentarFicha" />
+    <Button android:id="@+id/editarPaciente" android:visibility="gone" style="@style/DGAccion" android:text="Editar datos" android:onClick="editarPaciente" />
+    <LinearLayout android:id="@+id/formularioPaciente" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+    <TextView android:text="Nombres" style="@style/DGEtiqueta" />
+    <EditText android:id="@+id/edNombres" style="@style/DGCampo"
+        android:inputType="textCapWords" android:maxLength="100" />
+    <TextView android:text="Apellido paterno" style="@style/DGEtiqueta" />
+    <EditText android:id="@+id/edPaterno" style="@style/DGCampo"
+        android:inputType="textCapWords" android:maxLength="80" />
+    <TextView android:text="Apellido materno" style="@style/DGEtiqueta" />
+    <EditText android:id="@+id/edMaterno" style="@style/DGCampo"
+        android:inputType="textCapWords" android:maxLength="80" />
+    <TextView android:text="CI" style="@style/DGEtiqueta" />
+    <EditText android:id="@+id/edCi" style="@style/DGCampo"
+        android:inputType="number" android:maxLength="20" />
+    <TextView android:text="Celular" style="@style/DGEtiqueta" />
+    <EditText android:id="@+id/edCelular" style="@style/DGCampo"
+        android:inputType="phone" android:maxLength="20" />
+    <TextView android:text="Fecha de nacimiento (AAAA-MM-DD)" style="@style/DGEtiqueta" />
+    <EditText android:id="@+id/edNacimiento" style="@style/DGCampo"
+        android:inputType="textNoSuggestions" android:maxLength="10" />
+    <Button android:id="@+id/guardarPaciente" style="@style/DGAccion" android:text="Guardar cambios" android:onClick="guardarPaciente" />
+    <Button style="@style/DGAccion" android:text="Cancelar" android:onClick="cancelarEdicion" />
+    </LinearLayout>
+    <Button style="@style/DGAccion" android:text="Volver" android:onClick="volver" />
+    </LinearLayout>
+</ScrollView>

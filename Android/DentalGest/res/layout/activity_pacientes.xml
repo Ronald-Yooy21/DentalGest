@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:padding="16dp"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F4F9F6" android:focusableInTouchMode="true">
+    <TextView android:text="Pacientes" style="@style/DGTitulo" />
+    <EditText android:id="@+id/buscarPaciente" style="@style/DGCampo"
+        android:hint="Nombre completo o CI" android:inputType="text" android:imeOptions="actionSearch" />
+    <Button android:id="@+id/botonBuscarPaciente" style="@style/DGAccion" android:text="Buscar" android:onClick="buscarPacientes" />
+
+ 
+    <TextView android:id="@+id/estadoPacientes" style="@style/DGEtiqueta" />
+    <include layout="@layout/encabezado_pacientes" />
+    <ListView android:id="@+id/listaPacientes" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" />
+    <Button style="@style/DGAccion" android:text="Volver" android:onClick="volver" />
+</LinearLayout>

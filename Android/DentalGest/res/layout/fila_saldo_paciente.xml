@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:minHeight="52dp" android:paddingLeft="6dp" android:paddingRight="4dp">
+    <TextView android:id="@+id/nombreSaldoPaciente" android:layout_width="0dp"
+        android:layout_height="wrap_content" android:layout_weight="2"
+        android:paddingTop="5dp" android:paddingBottom="5dp" android:paddingRight="4dp"
+        android:textColor="#164B3F" android:textSize="13sp" />
+    <TextView android:id="@+id/ciSaldoPaciente" android:layout_width="0dp"
+        android:layout_height="wrap_content" android:layout_weight="1"
+        android:paddingTop="5dp" android:paddingBottom="5dp" android:paddingRight="4dp"
+        android:textColor="#164B3F" android:textSize="13sp" />
+    <TextView android:id="@+id/montoSaldoPaciente" android:layout_width="0dp"
+        android:layout_height="wrap_content" android:layout_weight="1.25"
+        android:paddingTop="5dp" android:paddingBottom="5dp" android:paddingRight="4dp"
+        android:textColor="#164B3F" android:textSize="13sp" />
+    <Button android:id="@+id/verSaldoPaciente" android:layout_width="48dp"
+        android:layout_height="48dp" android:minWidth="0dp" android:padding="0dp"
+        android:background="@drawable/dg_boton" android:text="Ver"
+        android:textColor="#FFFFFF" android:textSize="13sp" />
+</LinearLayout>

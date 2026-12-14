@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F4F9F6" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp" android:focusableInTouchMode="true">
+        <TextView style="@style/DGTitulo" android:text="Registrar paciente" />
+        <TextView style="@style/DGEtiqueta" android:text="Datos personales" />
+        <TextView style="@style/DGEtiqueta" android:text="Nombres *" android:labelFor="@+id/nombres" />
+        <EditText android:id="@id/nombres" style="@style/DGCampo"
+            android:inputType="textCapWords" android:maxLength="100" />
+        <TextView style="@style/DGEtiqueta" android:text="Apellido paterno *" android:labelFor="@+id/paterno" />
+        <EditText android:id="@id/paterno" style="@style/DGCampo"
+            android:inputType="textCapWords" android:maxLength="80" />
+        <TextView style="@style/DGEtiqueta" android:text="Apellido materno" android:labelFor="@+id/materno" />
+        <EditText android:id="@id/materno" style="@style/DGCampo"
+            android:inputType="textCapWords" android:maxLength="80" />
+        <TextView style="@style/DGEtiqueta" android:text="CI *" android:labelFor="@+id/ci" />
+        <EditText android:id="@id/ci" style="@style/DGCampo"
+            android:inputType="number" android:maxLength="20" />
+        <TextView style="@style/DGEtiqueta" android:text="Número celular" android:labelFor="@+id/celular" />
+        <EditText android:id="@id/celular" style="@style/DGCampo"
+            android:inputType="phone" android:maxLength="20" />
+        <Button android:id="@+id/nacimiento" style="@style/DGAccion" android:text="Seleccionar fecha de nacimiento *" android:onClick="elegirNacimiento" />
+        <TextView android:id="@+id/edad" style="@style/DGEtiqueta" android:text="Edad: —" />
+        <TextView style="@style/DGTitulo" android:text="Primer tratamiento" android:layout_marginTop="18dp" />
+        <TextView android:id="@+id/estadoCatalogo" style="@style/DGEtiqueta" android:text="Cargando catálogo…" />
+        <Spinner android:id="@+id/catalogo" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp" />
+        <Button android:id="@+id/reintentar" style="@style/DGAccion" android:text="Reintentar catálogo" android:onClick="reintentarCatalogo" />
+        <TextView style="@style/DGEtiqueta" android:text="Costo acordado (Bs) *" android:labelFor="@+id/costo" />
+        <EditText android:id="@id/costo" style="@style/DGCampo"
+            android:inputType="numberDecimal" android:maxLength="11" />
+        <TextView style="@style/DGEtiqueta" android:text="Pago inicial (Bs) *" android:labelFor="@+id/pago" />
+        <EditText android:id="@id/pago" style="@style/DGCampo"
+            android:inputType="numberDecimal" android:maxLength="11" />
+        <TextView android:id="@+id/saldo" style="@style/DGTitulo" android:text="Saldo pendiente: —" android:layout_marginTop="10dp" />
+        <TextView style="@style/DGEtiqueta" android:text="Próxima cita (opcional)" />
+        <Button android:id="@+id/cita" style="@style/DGAccion" android:text="Seleccionar fecha y hora" android:onClick="elegirCita" />
+        <Button android:id="@+id/quitar" style="@style/DGAccion" android:text="Quitar cita" android:onClick="quitarCita" />
+        <Button android:id="@+id/registrar" style="@style/DGAccion" android:text="Registrar" android:onClick="registrar" />
+        <Button style="@style/DGAccion" android:text="Volver" android:onClick="volver" />
+    </LinearLayout>
+</ScrollView>

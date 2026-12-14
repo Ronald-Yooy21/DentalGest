@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="12dp"
+    android:focusableInTouchMode="true" android:background="#F4F9F6">
+
+    <TextView style="@style/DGTitulo" android:text="Pagos" />
+    <EditText android:id="@+id/buscarSaldoPaciente" style="@style/DGCampo"
+        android:hint="Nombre o CI" android:inputType="text" android:imeOptions="actionSearch" />
+    <Button style="@style/DGAccion" android:text="Buscar" android:onClick="buscarPagos" />
+    <CheckBox android:id="@+id/verTodosPagos" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:minHeight="48dp"
+        android:textColor="#164B3F" android:text="Ver todos los pacientes" />
+    <TextView android:id="@+id/estadoPagos" style="@style/DGEtiqueta"
+        android:layout_marginBottom="8dp" />
+    <include layout="@layout/encabezado_saldos" />
+    <ListView android:id="@+id/listaSaldos" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:background="#FFFFFF" />
+    <Button style="@style/DGAccion" android:text="Volver" android:onClick="volver" />
+</LinearLayout>

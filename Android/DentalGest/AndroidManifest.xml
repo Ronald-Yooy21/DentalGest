@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.dentalgest" android:versionCode="1" android:versionName="1.0">
+    
+    <uses-sdk android:minSdkVersion="16" 
+        android:targetSdkVersion="26" />
+    
+    <uses-permission android:name="android.permission.INTERNET" />
+    
+    <application android:label="Dental Gest" 
+        android:allowBackup="false"
+        android:icon="@drawable/ic_dental_gest"
+        android:theme="@android:style/Theme.Holo.Light.NoActionBar">
+        
+        <activity android:name=".MainActivity" android:exported="true" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        	
+        </activity>
+        <activity android:name=".TratamientosPacienteActivity" android:exported="false" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+		<activity android:name=".PagosTratamientoActivity" android:exported="false" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+		<activity android:name=".CitasPacienteActivity" android:exported="false" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+        <activity android:name=".PacientesActivity" android:exported="false" />
+		<activity android:name=".FichaPacienteActivity" android:exported="false" />
+		<activity android:name=".PagosActivity" android:exported="false"
+				    android:screenOrientation="portrait"
+				    android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+        <activity android:name=".AgendaCitasActivity"
+		    android:exported="false"
+		    android:screenOrientation="portrait"
+		    android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+        <activity android:name=".RegistrarPacienteActivity" android:exported="false"
+            android:windowSoftInputMode="adjustResize|stateAlwaysHidden" android:screenOrientation="portrait" />
+        <activity android:name=".EstadisticasActivity"
+		    android:exported="false"
+		    android:screenOrientation="portrait" />
+    </application>
+</manifest>
